@@ -95,19 +95,22 @@ contract PasswordlessAuthDemo {
 
 # Expected Output:
 ### Contract Deployed
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/498d2ec1-1a07-432f-9eec-1abc583d528a" />
+<img width="1534" height="696" alt="PASSWORD LESS (1)" src="https://github.com/user-attachments/assets/d2762138-dd43-4610-b518-87e9cc54de01" />
+
 
 ### Users can register without a password.
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/15b0c23c-bc5d-4874-955c-e2e013d71063" />
+<img width="1534" height="689" alt="PASSWORD LESS (2)" src="https://github.com/user-attachments/assets/f7e805d3-3b00-43e6-a034-205c5504cbe7" />
 
 
 ### Users sign a challenge with their private key for authentication.
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/67ee310b-4309-4d83-9039-2af93e13d262" />
+
+<img width="1530" height="700" alt="PASSWORD LESS (3)" src="https://github.com/user-attachments/assets/9f60df22-48bb-48d2-a3af-8a5ebc75369c" />
+
 
 
 ### The smart contract verifies signatures to confirm identity.
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4e12ea36-b3a3-4837-933a-ac010fc65858" />
 
+<img width="1535" height="688" alt="PASSWORD LESS(4)" src="https://github.com/user-attachments/assets/ebb213dc-016d-4290-85b5-e81d8c954563" />
 
 
 # High-Level Overview:
